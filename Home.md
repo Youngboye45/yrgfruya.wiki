@@ -1,0 +1,2 @@
+Welcome to the yrgfruya wiki!
+**GbbbhbcxgbhesdbaghwbsdxczhFbgfdxbvfhfdXCBhvbdsedxcb hvbsdxch bhcsxbv hcb vhdsb hdscdbsahvb xhvbcdhabvchdsbvadshbfvhsabvHAVBHGVB XCHAVGBHAVBDHABDSAVSBSDHSAVBSBDHBVHABVHBHBAHS**
